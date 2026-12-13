@@ -1,0 +1,5263 @@
+{
+  "kategorie": [
+    {
+      "nazwa": "Zwierzęta",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/01_Zwierzęta/Biedronka.jpg",
+          "odp": "Biedronka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Bizon.jpg",
+          "odp": "Bizon"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Bocian.jpg",
+          "odp": "Bocian"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Bóbr.jpg",
+          "odp": "Bóbr"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Delfin.jpg",
+          "odp": "Delfin"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Dzik.jpg",
+          "odp": "Dzik"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Dzięcioł.jpg",
+          "odp": "Dzięcioł"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Feliks.jpg",
+          "odp": "Feliks"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Fini(mały).jpg",
+          "odp": "Fini(mały)"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Flaming.jpg",
+          "odp": "Flaming"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Foka.jpg",
+          "odp": "Foka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Gepard.jpg",
+          "odp": "Gepard"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Goryl.jpg",
+          "odp": "Goryl"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Gołąb.jpg",
+          "odp": "Gołąb"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Gęś.jpg",
+          "odp": "Gęś"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Hiena.jpg",
+          "odp": "Hiena"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Hipopotam.jpg",
+          "odp": "Hipopotam"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Indyk.jpg",
+          "odp": "Indyk"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Jeleń.jpg",
+          "odp": "Jeleń"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Jeż.jpg",
+          "odp": "Jeż"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Kaczka.jpg",
+          "odp": "Kaczka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Kameleon.jpg",
+          "odp": "Kameleon"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Kangur.jpg",
+          "odp": "Kangur"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Koala.jpg",
+          "odp": "Koala"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Kogut.jpg",
+          "odp": "Kogut"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Koliber.jpg",
+          "odp": "Koliber"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Konik morski.jpg",
+          "odp": "Konik morski"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Konik polny.jpg",
+          "odp": "Konik polny"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Koza.jpg",
+          "odp": "Koza"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Koń.jpg",
+          "odp": "Koń"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Krab.jpg",
+          "odp": "Krab"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Kret.jpg",
+          "odp": "Kret"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Krokodyl.jpg",
+          "odp": "Krokodyl"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Krowa.jpg",
+          "odp": "Krowa"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Królik.jpg",
+          "odp": "Królik"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Lampart.jpg",
+          "odp": "Lampart"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Legwan.jpg",
+          "odp": "Legwan"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Leniwiec.jpg",
+          "odp": "Leniwiec"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Lew.jpg",
+          "odp": "Lew"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Lis.jpg",
+          "odp": "Lis"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Lusia.jpg",
+          "odp": "Lusia"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Małpa.jpg",
+          "odp": "Małpa"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Meduza.jpg",
+          "odp": "Meduza"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Motyl.jpg",
+          "odp": "Motyl"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Mrówka.jpg",
+          "odp": "Mrówka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Mysz.jpg",
+          "odp": "Mysz"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Niedźwiedź brunatny.jpg",
+          "odp": "Niedźwiedź brunatny"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Niedźwiedź polarny.jpg",
+          "odp": "Niedźwiedź polarny"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Nietoperz.jpg",
+          "odp": "Nietoperz"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Nosorożec.jpg",
+          "odp": "Nosorożec"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Orka.jpg",
+          "odp": "Orka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Orzeł.jpg",
+          "odp": "Orzeł"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Osa.jpg",
+          "odp": "Osa"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Osioł.jpg",
+          "odp": "Osioł"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Owca.jpg",
+          "odp": "Owca"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Ośmiornica.jpg",
+          "odp": "Ośmiornica"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pająk.jpg",
+          "odp": "Pająk"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pancernik.jpg",
+          "odp": "Pancernik"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Panda.jpg",
+          "odp": "Panda"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Papuga.jpg",
+          "odp": "Papuga"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Paw.jpg",
+          "odp": "Paw"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pelikan.jpg",
+          "odp": "Pelikan"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pies.jpg",
+          "odp": "Pies"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pingwin.jpg",
+          "odp": "Pingwin"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Pszczoła.jpg",
+          "odp": "Pszczoła"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Rekin.jpg",
+          "odp": "Rekin"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Rozdymka.jpg",
+          "odp": "Rozdymka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Rozgwiazda.jpg",
+          "odp": "Rozgwiazda"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Ryś.jpg",
+          "odp": "Ryś"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Skorpion.jpg",
+          "odp": "Skorpion"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Sowa.jpg",
+          "odp": "Sowa"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Struś.jpg",
+          "odp": "Struś"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Słoń.jpg",
+          "odp": "Słoń"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Tukan.jpg",
+          "odp": "Tukan"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Tygrys.jpg",
+          "odp": "Tygrys"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Ważka.jpg",
+          "odp": "Ważka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Wielbłąd.jpg",
+          "odp": "Wielbłąd"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Wiewiórka.jpg",
+          "odp": "Wiewiórka"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Wilk.jpg",
+          "odp": "Wilk"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Wydra.jpg",
+          "odp": "Wydra"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Wąż.jpg",
+          "odp": "Wąż"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Zebra.jpg",
+          "odp": "Zebra"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Łabędź.jpg",
+          "odp": "Łabędź"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Łoś.jpg",
+          "odp": "Łoś"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Ślimak.jpg",
+          "odp": "Ślimak"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Świnia.jpg",
+          "odp": "Świnia"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Żaba.jpg",
+          "odp": "Żaba"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Żyrafa.jpg",
+          "odp": "Żyrafa"
+        },
+        {
+          "plik": "zdjecia/01_Zwierzęta/Żółw morski.jpg",
+          "odp": "Żółw morski"
+        }
+      ]
+    },
+    {
+      "nazwa": "Boże Narodzenie",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Aniołek w śniegu.jpg",
+          "odp": "Aniołek w śniegu"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Barszcz z uszkami.jpg",
+          "odp": "Barszcz z uszkami"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Bałwan.jpg",
+          "odp": "Bałwan"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Bombki.jpg",
+          "odp": "Bombki"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Choinka.jpg",
+          "odp": "Choinka"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Czapka mikołaja.jpg",
+          "odp": "Czapka mikołaja"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Dawanie prezentów.jpg",
+          "odp": "Dawanie prezentów"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Domek z piernika.jpg",
+          "odp": "Domek z piernika"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Dorosły kevin.jpg",
+          "odp": "Dorosły kevin"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Dziadek do orzechów.jpg",
+          "odp": "Dziadek do orzechów"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Dzielenie się opłatkiem.jpg",
+          "odp": "Dzielenie się opłatkiem"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Elf.jpg",
+          "odp": "Elf"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Gorąca czekolada.jpg",
+          "odp": "Gorąca czekolada"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Grzaniec.jpg",
+          "odp": "Grzaniec"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Gwiazda na czubku choinki.jpg",
+          "odp": "Gwiazda na czubku choinki"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Jarmark bożonarodzeniowy.jpg",
+          "odp": "Jarmark bożonarodzeniowy"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Jasełka.jpg",
+          "odp": "Jasełka"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Jemioła.jpg",
+          "odp": "Jemioła"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Kalendarz adwentowy.jpg",
+          "odp": "Kalendarz adwentowy"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Karp w wannie.jpg",
+          "odp": "Karp w wannie"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Kevin sam w domu.jpg",
+          "odp": "Kevin sam w domu"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Kolędnicy.jpg",
+          "odp": "Kolędnicy"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Kominek.jpg",
+          "odp": "Kominek"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Krasnale świąteczne.jpg",
+          "odp": "Krasnale świąteczne"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Kula śnieżna.jpg",
+          "odp": "Kula śnieżna"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Lampki świąteczne.jpg",
+          "odp": "Lampki świąteczne"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Laska cukrowa.jpg",
+          "odp": "Laska cukrowa"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Lodowisko.jpg",
+          "odp": "Lodowisko"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Makowiec.jpg",
+          "odp": "Makowiec"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Mikołaj.jpg",
+          "odp": "Mikołaj"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Opłatek.jpg",
+          "odp": "Opłatek"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Piernikowy ludzik.jpg",
+          "odp": "Piernikowy ludzik"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Prezenty.jpg",
+          "odp": "Prezenty"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Renifer.jpg",
+          "odp": "Renifer"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Rózga.jpg",
+          "odp": "Rózga"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Sanie Mikołaja.jpg",
+          "odp": "Sanie Mikołaja"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Sanki.jpg",
+          "odp": "Sanki"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Siano pod obrusem.jpg",
+          "odp": "Siano pod obrusem"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Skarpeta na prezenty.jpg",
+          "odp": "Skarpeta na prezenty"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Szopka bożonarodzeniowa.jpg",
+          "odp": "Szopka bożonarodzeniowa"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Trzej Królowie.jpg",
+          "odp": "Trzej Królowie"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Wieniec adwentowy.jpg",
+          "odp": "Wieniec adwentowy"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Wieniec świąteczny.jpg",
+          "odp": "Wieniec świąteczny"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Zimne ognie.jpg",
+          "odp": "Zimne ognie"
+        },
+        {
+          "plik": "zdjecia/02_Boże_Narodzenie/Łańcuch choinkowy.jpg",
+          "odp": "Łańcuch choinkowy"
+        }
+      ]
+    },
+    {
+      "nazwa": "Narzędzia",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/03_Narzędzia/Excel.jpg",
+          "odp": "Excel"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/WinRAR.jpg",
+          "odp": "WinRAR"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/Word.jpg",
+          "odp": "Word"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/dmuchawa.jpg",
+          "odp": "dmuchawa"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/gleboglyzarka.jpg",
+          "odp": "gleboglyzarka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/gwoździarka.jpg",
+          "odp": "gwoździarka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/imbus.jpg",
+          "odp": "imbus"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/klucz francuski(nastawny).jpg",
+          "odp": "klucz francuski(nastawny)"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/klucz płaski.jpg",
+          "odp": "klucz płaski"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/klucz udarowy.jpg",
+          "odp": "klucz udarowy"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/kombinerki.jpg",
+          "odp": "kombinerki"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/kompresor.jpg",
+          "odp": "kompresor"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/kosiarka.jpg",
+          "odp": "kosiarka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/lewarek.jpg",
+          "odp": "lewarek"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/lutownica.jpg",
+          "odp": "lutownica"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/metrówka.jpg",
+          "odp": "metrówka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/miernik elektryczny(multimetr).jpg",
+          "odp": "miernik elektryczny(multimetr)"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/młotek.jpg",
+          "odp": "młotek"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/nożyce do żywopłotu.jpg",
+          "odp": "nożyce do żywopłotu"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/nóż do tapet.jpg",
+          "odp": "nóż do tapet"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/opalarka.jpg",
+          "odp": "opalarka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/piła tarczowa(pilarka).jpg",
+          "odp": "piła tarczowa(pilarka)"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/piła łańcuchowa.jpg",
+          "odp": "piła łańcuchowa"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/piła.jpg",
+          "odp": "piła"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/poziomica.jpg",
+          "odp": "poziomica"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/szpachla.jpg",
+          "odp": "szpachla"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/wkrętak.jpg",
+          "odp": "wkrętak"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/wkrętarka.jpg",
+          "odp": "wkrętarka"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/zaciskarka złączy.jpg",
+          "odp": "zaciskarka złączy"
+        },
+        {
+          "plik": "zdjecia/03_Narzędzia/zestaw bitów.jpg",
+          "odp": "zestaw bitów"
+        }
+      ]
+    },
+    {
+      "nazwa": "Potrawy",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/04_Potrawy/Corn Dog.jpg",
+          "odp": "Corn Dog"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Croissant.jpg",
+          "odp": "Croissant"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Curry.jpg",
+          "odp": "Curry"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Frytki.jpg",
+          "odp": "Frytki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Hot dog.jpg",
+          "odp": "Hot dog"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Lody.jpg",
+          "odp": "Lody"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Nachos.jpg",
+          "odp": "Nachos"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Pączek.jpg",
+          "odp": "Pączek"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Sałatka jarzynowa.jpg",
+          "odp": "Sałatka jarzynowa"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Spaghetti.jpg",
+          "odp": "Spaghetti"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Szarlotka.jpg",
+          "odp": "Szarlotka"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/barszcz biały(żurek).jpg",
+          "odp": "barszcz biały(żurek)"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/bigos.jpg",
+          "odp": "bigos"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/czernina.jpg",
+          "odp": "czernina"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/gofry.jpg",
+          "odp": "gofry"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/gołąbki.jpg",
+          "odp": "gołąbki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/hamburger.jpg",
+          "odp": "hamburger"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/kaszanka.jpg",
+          "odp": "kaszanka"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/kebab.jpg",
+          "odp": "kebab"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/kopytka.jpg",
+          "odp": "kopytka"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/kotlet mielony.jpg",
+          "odp": "kotlet mielony"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/lasagne(lazania).jpg",
+          "odp": "lasagne(lazania)"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/mizeria.jpg",
+          "odp": "mizeria"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/naleśniki.jpg",
+          "odp": "naleśniki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/omlet.jpg",
+          "odp": "omlet"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/oscypki.jpg",
+          "odp": "oscypki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/owsianka.jpg",
+          "odp": "owsianka"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/pajda ze smalcem.jpg",
+          "odp": "pajda ze smalcem"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/pierogi.jpg",
+          "odp": "pierogi"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/pizza.jpg",
+          "odp": "pizza"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/placki ziemniaczane.jpg",
+          "odp": "placki ziemniaczane"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/pyzy.jpg",
+          "odp": "pyzy"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/ramen.jpg",
+          "odp": "ramen"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/rosół.jpg",
+          "odp": "rosół"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/sernik.jpg",
+          "odp": "sernik"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/sushi.jpg",
+          "odp": "sushi"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/tacos.jpg",
+          "odp": "tacos"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/tiramisu.jpg",
+          "odp": "tiramisu"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/tosty.jpg",
+          "odp": "tosty"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/zapiekanki.jpg",
+          "odp": "zapiekanki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/łazanki.jpg",
+          "odp": "łazanki"
+        },
+        {
+          "plik": "zdjecia/04_Potrawy/Śledź.jpg",
+          "odp": "Śledź"
+        }
+      ]
+    },
+    {
+      "nazwa": "Artyści Muzyczni",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Andrzej Piaseczny(Piasek).jpg",
+          "odp": "Andrzej Piaseczny(Piasek)"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Arianna Grande.jpg",
+          "odp": "Arianna Grande"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/BTSwebp.jpg",
+          "odp": "BTSwebp"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Bedoes.jpg",
+          "odp": "Bedoes"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Billie Eilish.jpg",
+          "odp": "Billie Eilish"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Bruno Mars.jpg",
+          "odp": "Bruno Mars"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Cardi B.jpg",
+          "odp": "Cardi B"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Chris Brown.jpg",
+          "odp": "Chris Brown"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Daria Zawiałow.jpg",
+          "odp": "Daria Zawiałow"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Dawid Podsiadło.jpg",
+          "odp": "Dawid Podsiadło"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Doda.jpg",
+          "odp": "Doda"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Drake.jpg",
+          "odp": "Drake"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Dua Lipa.jpg",
+          "odp": "Dua Lipa"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Eminem.jpg",
+          "odp": "Eminem"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Ewa Farna.jpg",
+          "odp": "Ewa Farna"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Harry Styles.jpg",
+          "odp": "Harry Styles"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Justin Bieber.jpg",
+          "odp": "Justin Bieber"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Kaśka Sochacka.jpg",
+          "odp": "Kaśka Sochacka"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Lady Punk.jpg",
+          "odp": "Lady Punk"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Malik montana.jpg",
+          "odp": "Malik montana"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Marek Grechuta.jpg",
+          "odp": "Marek Grechuta"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Maryla Rodowicz.jpg",
+          "odp": "Maryla Rodowicz"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Mata.jpg",
+          "odp": "Mata"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Modelki.jpg",
+          "odp": "Modelki"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Mrozu.jpg",
+          "odp": "Mrozu"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Myslovitz.jpg",
+          "odp": "Myslovitz"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Nicki Minaj.jpg",
+          "odp": "Nicki Minaj"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Pitbull.jpg",
+          "odp": "Pitbull"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Quebonafide.jpg",
+          "odp": "Quebonafide"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Rihanna.jpg",
+          "odp": "Rihanna"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Sabrina Carpenter.jpg",
+          "odp": "Sabrina Carpenter"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Sanah.jpg",
+          "odp": "Sanah"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Skolim.jpg",
+          "odp": "Skolim"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Sobel.jpg",
+          "odp": "Sobel"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Sylwia Grzeszczak.jpg",
+          "odp": "Sylwia Grzeszczak"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Taco Hemingway.jpg",
+          "odp": "Taco Hemingway"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Taylor Swift.jpg",
+          "odp": "Taylor Swift"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/The Weekend.jpg",
+          "odp": "The Weekend"
+        },
+        {
+          "plik": "zdjecia/05_Artyści Muzyczni/Zbigniew Wodecki.jpg",
+          "odp": "Zbigniew Wodecki"
+        }
+      ]
+    },
+    {
+      "nazwa": "Geografia",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/06_Geografia/Afryka.jpg",
+          "odp": "Afryka"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Alpy.jpg",
+          "odp": "Alpy"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Amazonka.jpg",
+          "odp": "Amazonka"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Ameryka Południowa.jpg",
+          "odp": "Ameryka Południowa"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Ameryka Północna.jpg",
+          "odp": "Ameryka Północna"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Antarktyda.jpg",
+          "odp": "Antarktyda"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Australia.jpg",
+          "odp": "Australia"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Austria.jpg",
+          "odp": "Austria"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Azja.jpg",
+          "odp": "Azja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Bug.jpg",
+          "odp": "Bug"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Chiny.jpg",
+          "odp": "Chiny"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Chorwacja.jpg",
+          "odp": "Chorwacja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Czechy.jpg",
+          "odp": "Czechy"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Dania.jpg",
+          "odp": "Dania"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Dolnośląskie.jpg",
+          "odp": "Dolnośląskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Europa.jpg",
+          "odp": "Europa"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Francja.jpg",
+          "odp": "Francja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Grecja.jpg",
+          "odp": "Grecja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Hiszpania.jpg",
+          "odp": "Hiszpania"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Indie.jpg",
+          "odp": "Indie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Japonia.jpg",
+          "odp": "Japonia"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Kanada.jpg",
+          "odp": "Kanada"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Kujawsko-pomorskie.jpg",
+          "odp": "Kujawsko pomorskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Lubelskie.jpg",
+          "odp": "Lubelskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Lubuskie.jpg",
+          "odp": "Lubuskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Mazowieckie.jpg",
+          "odp": "Mazowieckie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Małopolskie.jpg",
+          "odp": "Małopolskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Morze Bałtyckie.jpg",
+          "odp": "Morze Bałtyckie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Morze Śródziemne.jpg",
+          "odp": "Morze Śródziemne"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Odra.jpg",
+          "odp": "Odra"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Opolskie.jpg",
+          "odp": "Opolskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Podkarpackie.jpg",
+          "odp": "Podkarpackie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Podlaskie.jpg",
+          "odp": "Podlaskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Pomorskie.jpg",
+          "odp": "Pomorskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Portugalia.jpg",
+          "odp": "Portugalia"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Rosja.jpg",
+          "odp": "Rosja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Rumunia.jpg",
+          "odp": "Rumunia"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Szwajcaria.jpg",
+          "odp": "Szwajcaria"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Szwecja.jpg",
+          "odp": "Szwecja"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Warmińsko-mazurskie.jpg",
+          "odp": "Warmińsko mazurskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Wielkopolskie.jpg",
+          "odp": "Wielkopolskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Wisła.jpg",
+          "odp": "Wisła"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Węgry.jpg",
+          "odp": "Węgry"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Włochy.jpg",
+          "odp": "Włochy"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Zachodnio-pomorskie.jpg",
+          "odp": "Zachodnio pomorskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/kompas.jpg",
+          "odp": "kompas"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/pustynia piaszczysta.jpg",
+          "odp": "pustynia piaszczysta"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Łódzkie.jpg",
+          "odp": "Łódzkie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Śląskie.jpg",
+          "odp": "Śląskie"
+        },
+        {
+          "plik": "zdjecia/06_Geografia/Świętokrzyskie.jpg",
+          "odp": "Świętokrzyskie"
+        }
+      ]
+    },
+    {
+      "nazwa": "Ciało człowieka",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Bark.jpg",
+          "odp": "Bark"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Biceps.jpg",
+          "odp": "Biceps"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Brew.jpg",
+          "odp": "Brew"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Brzuch.jpg",
+          "odp": "Brzuch"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Czaszka.jpg",
+          "odp": "Czaszka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/DNA.jpg",
+          "odp": "DNA"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Dłoń.jpg",
+          "odp": "Dłoń"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Elektrokardiografia (EKG).jpg",
+          "odp": "Elektrokardiografia (EKG)"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Jelita.jpg",
+          "odp": "Jelita"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Język.jpg",
+          "odp": "Język"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Kciuk.jpg",
+          "odp": "Kciuk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Kolano.jpg",
+          "odp": "Kolano"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Kostka.jpg",
+          "odp": "Kostka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Kość.jpg",
+          "odp": "Kość"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Kregoslup.jpg",
+          "odp": "Kregoslup"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Krwinki.jpg",
+          "odp": "Krwinki"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Miednica.jpg",
+          "odp": "Miednica"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Mózg.jpg",
+          "odp": "Mózg"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Naczynia krwionosne.jpg",
+          "odp": "Naczynia krwionosne"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Nadgarstek.jpg",
+          "odp": "Nadgarstek"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Neuron.jpg",
+          "odp": "Neuron"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Nos.jpg",
+          "odp": "Nos"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Obojczyk.jpg",
+          "odp": "Obojczyk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Odcisk palca.jpg",
+          "odp": "Odcisk palca"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Oko.jpg",
+          "odp": "Oko"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Paznokieć.jpg",
+          "odp": "Paznokieć"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Pieprzyk.jpg",
+          "odp": "Pieprzyk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Piercing.jpg",
+          "odp": "Piercing"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Pięść.jpg",
+          "odp": "Pięść"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Plecy.jpg",
+          "odp": "Plecy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Pryszcze.jpg",
+          "odp": "Pryszcze"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Pępek.jpg",
+          "odp": "Pępek"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Płuca.jpg",
+          "odp": "Płuca"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Rezonans magnetyczny(RM, MRI).jpg",
+          "odp": "Rezonans magnetyczny(RM, MRI)"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Rzęsy.jpg",
+          "odp": "Rzęsy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Serce.jpg",
+          "odp": "Serce"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Skóra.jpg",
+          "odp": "Skóra"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Stopa.jpg",
+          "odp": "Stopa"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Szkielet.jpg",
+          "odp": "Szkielet"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Szyja.jpg",
+          "odp": "Szyja"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Tatuaże.jpg",
+          "odp": "Tatuaże"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Trzustka.jpg",
+          "odp": "Trzustka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Ucho.jpg",
+          "odp": "Ucho"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Udo.jpg",
+          "odp": "Udo"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Usta.jpg",
+          "odp": "Usta"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Wątroba.jpg",
+          "odp": "Wątroba"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Włosy.jpg",
+          "odp": "Włosy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Zdjęcie rentgenowskie.jpg",
+          "odp": "Zdjęcie rentgenowskie"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Zęby.jpg",
+          "odp": "Zęby"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Łokieć.jpg",
+          "odp": "Łokieć"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Łydka.jpg",
+          "odp": "Łydka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka/Żołądek.jpg",
+          "odp": "Żołądek"
+        }
+      ]
+    },
+    {
+      "nazwa": "W Kuchni",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/08_W_Kuchni/Air Fryer (frytkownica beztłuszczowa).jpg",
+          "odp": "Air Fryer (frytkownica beztłuszczowa)"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Blender.jpg",
+          "odp": "Blender"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Brytfanna.jpg",
+          "odp": "Brytfanna"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Chochla.jpg",
+          "odp": "Chochla"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Ekspres do kawy.jpg",
+          "odp": "Ekspres do kawy"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Moździerz.jpg",
+          "odp": "Moździerz"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Płyta indukcyjna (indukcja).jpg",
+          "odp": "Płyta indukcyjna (indukcja)"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Toster.jpg",
+          "odp": "Toster"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Wok.jpg",
+          "odp": "Wok"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/Zamrażarka.jpg",
+          "odp": "Zamrażarka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/blacha do pieczenia.jpg",
+          "odp": "blacha do pieczenia"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/chlebak.jpg",
+          "odp": "chlebak"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/czajnik.jpg",
+          "odp": "czajnik"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/deski do krojenia.jpg",
+          "odp": "deski do krojenia"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/durszlak.jpg",
+          "odp": "durszlak"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/dzbanek z miarką(miarka).jpg",
+          "odp": "dzbanek z miarką(miarka)"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/fartuch kuchenny.jpg",
+          "odp": "fartuch kuchenny"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/folia aluminiowa.jpg",
+          "odp": "folia aluminiowa"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/folia spożywcza.jpg",
+          "odp": "folia spożywcza"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/garnek.jpg",
+          "odp": "garnek"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/gąbki do zmywania.jpg",
+          "odp": "gąbki do zmywania"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/kieliszek.jpg",
+          "odp": "kieliszek"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/korkociąg.jpg",
+          "odp": "korkociąg"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/kubek.jpg",
+          "odp": "kubek"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/kuchenka mikrofalowa (mikrofalówka).jpg",
+          "odp": "kuchenka mikrofalowa (mikrofalówka)"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/lejek.jpg",
+          "odp": "lejek"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/lodówka.jpg",
+          "odp": "lodówka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/malakser.jpg",
+          "odp": "malakser"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/maszynka do mięsa.jpg",
+          "odp": "maszynka do mięsa"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/miska.jpg",
+          "odp": "miska"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/nóż do masła.jpg",
+          "odp": "nóż do masła"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/nóż do pieczywa.jpg",
+          "odp": "nóż do pieczywa"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/obieraczka.jpg",
+          "odp": "obieraczka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/okap kuchenny.jpg",
+          "odp": "okap kuchenny"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/opiekacz.jpg",
+          "odp": "opiekacz"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/ostrzałka.jpg",
+          "odp": "ostrzałka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/otwieracz do puszek.jpg",
+          "odp": "otwieracz do puszek"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/papier do pieczenia.jpg",
+          "odp": "papier do pieczenia"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/parowar.jpg",
+          "odp": "parowar"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/patelnia.jpg",
+          "odp": "patelnia"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/piekarnik.jpg",
+          "odp": "piekarnik"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/pędzle silikonowe.jpg",
+          "odp": "pędzle silikonowe"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/rondel.jpg",
+          "odp": "rondel"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/ręcznik papierowy.jpg",
+          "odp": "ręcznik papierowy"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/rękawice kuchenne.jpg",
+          "odp": "rękawice kuchenne"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/sitko.jpg",
+          "odp": "sitko"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/suszarka do naczyń.jpg",
+          "odp": "suszarka do naczyń"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/szczypce kuchenne.jpg",
+          "odp": "szczypce kuchenne"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/szklanka.jpg",
+          "odp": "szklanka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/słoik.jpg",
+          "odp": "słoik"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/talerze.jpg",
+          "odp": "talerze"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/tarka.jpg",
+          "odp": "tarka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/termometr kuchenny.jpg",
+          "odp": "termometr kuchenny"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/tortownica.jpg",
+          "odp": "tortownica"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/trzepaczka (rózga kuchenna).jpg",
+          "odp": "trzepaczka (rózga kuchenna)"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/tłuczek do mięsa.jpg",
+          "odp": "tłuczek do mięsa"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/tłuczek do ziemniaków.jpg",
+          "odp": "tłuczek do ziemniaków"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/waga kuchenna.jpg",
+          "odp": "waga kuchenna"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/wałek do ciasta.jpg",
+          "odp": "wałek do ciasta"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/widelec.jpg",
+          "odp": "widelec"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/wyciskacz (praska) do czosnku.jpg",
+          "odp": "wyciskacz (praska) do czosnku"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/wyciskacz do cytrusów.jpg",
+          "odp": "wyciskacz do cytrusów"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/zmywarka.jpg",
+          "odp": "zmywarka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/łopatka (szpatułka) silikonowa.jpg",
+          "odp": "łopatka (szpatułka) silikonowa"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/łyżka.jpg",
+          "odp": "łyżka"
+        },
+        {
+          "plik": "zdjecia/08_W_Kuchni/ścierki kuchenne.jpg",
+          "odp": "ścierki kuchenne"
+        }
+      ]
+    },
+    {
+      "nazwa": "Logo",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/09_Logo/Adidas.jpg",
+          "odp": "Adidas"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Allegro.jpg",
+          "odp": "Allegro"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Amazon.jpg",
+          "odp": "Amazon"
+        },
+        {
+          "plik": "zdjecia/09_Logo/BMW.jpg",
+          "odp": "BMW"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Croop.jpg",
+          "odp": "Croop"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Disney.jpg",
+          "odp": "Disney"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Erste.jpg",
+          "odp": "Erste"
+        },
+        {
+          "plik": "zdjecia/09_Logo/FedEx.jpg",
+          "odp": "FedEx"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Gmail.jpg",
+          "odp": "Gmail"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Google Chrome.jpg",
+          "odp": "Google Chrome"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Google.jpg",
+          "odp": "Google"
+        },
+        {
+          "plik": "zdjecia/09_Logo/H&M.jpg",
+          "odp": "H&M"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Hyundai.jpg",
+          "odp": "Hyundai"
+        },
+        {
+          "plik": "zdjecia/09_Logo/InPost.jpg",
+          "odp": "InPost"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Instagram.jpg",
+          "odp": "Instagram"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Kaufland.jpg",
+          "odp": "Kaufland"
+        },
+        {
+          "plik": "zdjecia/09_Logo/LEGO.jpg",
+          "odp": "LEGO"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Lacoste.jpg",
+          "odp": "Lacoste"
+        },
+        {
+          "plik": "zdjecia/09_Logo/LinkedIn.jpg",
+          "odp": "LinkedIn"
+        },
+        {
+          "plik": "zdjecia/09_Logo/MasterCard.jpg",
+          "odp": "MasterCard"
+        },
+        {
+          "plik": "zdjecia/09_Logo/McDonalds.jpg",
+          "odp": "McDonalds"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Mercedes.jpg",
+          "odp": "Mercedes"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Microsoft.jpg",
+          "odp": "Microsoft"
+        },
+        {
+          "plik": "zdjecia/09_Logo/NASA.jpg",
+          "odp": "NASA"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Netflix.jpg",
+          "odp": "Netflix"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Nike.jpg",
+          "odp": "Nike"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Orlen.jpg",
+          "odp": "Orlen"
+        },
+        {
+          "plik": "zdjecia/09_Logo/PKO.jpg",
+          "odp": "PKO"
+        },
+        {
+          "plik": "zdjecia/09_Logo/PZU.jpg",
+          "odp": "PZU"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Pepsi.jpg",
+          "odp": "Pepsi"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Pinterest.jpg",
+          "odp": "Pinterest"
+        },
+        {
+          "plik": "zdjecia/09_Logo/PlayStation.jpg",
+          "odp": "PlayStation"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Puma.jpg",
+          "odp": "Puma"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Red Bull.jpg",
+          "odp": "Red Bull"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Reserved.jpg",
+          "odp": "Reserved"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Rossmann.jpg",
+          "odp": "Rossmann"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Samsung.jpg",
+          "odp": "Samsung"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Shell.jpg",
+          "odp": "Shell"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Spotify.jpg",
+          "odp": "Spotify"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Starbucks.jpg",
+          "odp": "Starbucks"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Toyota.jpg",
+          "odp": "Toyota"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Volkswagen.jpg",
+          "odp": "Volkswagen"
+        },
+        {
+          "plik": "zdjecia/09_Logo/YouTube.jpg",
+          "odp": "YouTube"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Zus.jpg",
+          "odp": "Zus"
+        },
+        {
+          "plik": "zdjecia/09_Logo/empik.jpg",
+          "odp": "empik"
+        },
+        {
+          "plik": "zdjecia/09_Logo/facebook.jpg",
+          "odp": "facebook"
+        },
+        {
+          "plik": "zdjecia/09_Logo/Żabka.jpg",
+          "odp": "Żabka"
+        }
+      ]
+    },
+    {
+      "nazwa": "Matematyka",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/10_Matematyka/2,5.jpg",
+          "odp": "2,5"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Czterdzieści pięć.jpg",
+          "odp": "Czterdzieści pięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Czterdzieści sześć stopni.jpg",
+          "odp": "Czterdzieści sześć stopni"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwadzieścia cztery(2).jpg",
+          "odp": "Dwadzieścia cztery(2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwadzieścia cztery.jpg",
+          "odp": "Dwadzieścia cztery"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwadzieścia osiem.jpg",
+          "odp": "Dwadzieścia osiem"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwadzieścia siedem.jpg",
+          "odp": "Dwadzieścia siedem"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwanaście.jpg",
+          "odp": "Dwanaście"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwieście.jpg",
+          "odp": "Dwieście"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dziewięć (2).jpg",
+          "odp": "Dziewięć (2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dziewięć.jpg",
+          "odp": "Dziewięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dziewięćdziesiąt.jpg",
+          "odp": "Dziewięćdziesiąt"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Jeden.jpg",
+          "odp": "Jeden"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Osiem.jpg",
+          "odp": "Osiem"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Piętnaście.jpg",
+          "odp": "Piętnaście"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Szesnaście.jpg",
+          "odp": "Szesnaście"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sześć.jpg",
+          "odp": "Sześć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sześćdziesiąt.jpg",
+          "odp": "Sześćdziesiąt"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sześćset dwadzieścia pięć.jpg",
+          "odp": "Sześćset dwadzieścia pięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Trzy czwarte.jpg",
+          "odp": "Trzy czwarte"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Trzydzieści dziewięć.jpg",
+          "odp": "Trzydzieści dziewięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Trzydzieści pięć.jpg",
+          "odp": "Trzydzieści pięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Trzydzieści sześć.jpg",
+          "odp": "Trzydzieści sześć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Zero.jpg",
+          "odp": "Zero"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/dwa.jpg",
+          "odp": "dwa"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/dziesięć.jpg",
+          "odp": "dziesięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/koło.jpg",
+          "odp": "koło"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/kula.jpg",
+          "odp": "kula"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/okrąg.jpg",
+          "odp": "okrąg"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/parabola.jpg",
+          "odp": "parabola"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/pięć (2).jpg",
+          "odp": "pięć (2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/pięć.jpg",
+          "odp": "pięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/pięćdziesiąt sześć.jpg",
+          "odp": "pięćdziesiąt sześć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/romb.jpg",
+          "odp": "romb"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/sto osiemdziesiąt stopni.jpg",
+          "odp": "sto osiemdziesiąt stopni"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/stożek.jpg",
+          "odp": "stożek"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/trapez.jpg",
+          "odp": "trapez"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/trzy.jpg",
+          "odp": "trzy"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/trójkąt równoboczny.jpg",
+          "odp": "trójkąt równoboczny"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/trójkąt równoramienny.jpg",
+          "odp": "trójkąt równoramienny"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/walec.jpg",
+          "odp": "walec"
+        }
+      ]
+    },
+    {
+      "nazwa": "Warzywa",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/11_Warzywa/Bakłażan.jpg",
+          "odp": "Bakłażan"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Batat.jpg",
+          "odp": "Batat"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Brokuł.jpg",
+          "odp": "Brokuł"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Brukselka.jpg",
+          "odp": "Brukselka"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Burak.jpg",
+          "odp": "Burak"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Bób.jpg",
+          "odp": "Bób"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Cebula.jpg",
+          "odp": "Cebula"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Chilli.jpg",
+          "odp": "Chilli"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Chrzan.jpg",
+          "odp": "Chrzan"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Cukinia.jpg",
+          "odp": "Cukinia"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Czerwona kapusta.jpg",
+          "odp": "Czerwona kapusta"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Czosnek.jpg",
+          "odp": "Czosnek"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Dynia.jpg",
+          "odp": "Dynia"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Groszek.jpg",
+          "odp": "Groszek"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Kalafior.jpg",
+          "odp": "Kalafior"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Kalarepa.jpg",
+          "odp": "Kalarepa"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Kapusta.jpg",
+          "odp": "Kapusta"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Marchew.jpg",
+          "odp": "Marchew"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Ogórek.jpg",
+          "odp": "Ogórek"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Papryka czerwona.jpg",
+          "odp": "Papryka czerwona"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Pietruszka.jpg",
+          "odp": "Pietruszka"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Pomidor.jpg",
+          "odp": "Pomidor"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Por.jpg",
+          "odp": "Por"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Rabarbar.jpg",
+          "odp": "Rabarbar"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Rukola.jpg",
+          "odp": "Rukola"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Rzepa.jpg",
+          "odp": "Rzepa"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Rzodkiewka.jpg",
+          "odp": "Rzodkiewka"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Sałata masłowa.jpg",
+          "odp": "Sałata masłowa"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Seler.jpg",
+          "odp": "Seler"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Szparagi.jpg",
+          "odp": "Szparagi"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Szpinak.jpg",
+          "odp": "Szpinak"
+        },
+        {
+          "plik": "zdjecia/11_Warzywa/Ziemniak.jpg",
+          "odp": "Ziemniak"
+        }
+      ]
+    },
+    {
+      "nazwa": "Celebryci",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/12_Celebryci/Bill Gates.jpg",
+          "odp": "Bill Gates"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Borys Szyc.jpg",
+          "odp": "Borys Szyc"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Brad Pitt.jpg",
+          "odp": "Brad Pitt"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Cezary Pazura.jpg",
+          "odp": "Cezary Pazura"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Cristiano Ronaldo.jpg",
+          "odp": "Cristiano Ronaldo"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Donald Trump.jpg",
+          "odp": "Donald Trump"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Dorota Wellman.jpg",
+          "odp": "Dorota Wellman"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Dwayne The Rock Johnson.jpg",
+          "odp": "Dwayne The Rock Johnson"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Elon Musk.jpg",
+          "odp": "Elon Musk"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Friz.jpg",
+          "odp": "Friz"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Gordon Ramsay.jpg",
+          "odp": "Gordon Ramsay"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Iga Świątek.jpg",
+          "odp": "Iga Świątek"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Johnny Depp.jpg",
+          "odp": "Johnny Depp"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Keanu Reeves.jpg",
+          "odp": "Keanu Reeves"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Kuba Wojewódzki.jpg",
+          "odp": "Kuba Wojewódzki"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Kylian Mbappé.jpg",
+          "odp": "Kylian Mbappé"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Leonardo DiCaprio.jpg",
+          "odp": "Leonardo DiCaprio"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Lionel Messi.jpg",
+          "odp": "Lionel Messi"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Maciej Musiał.jpg",
+          "odp": "Maciej Musiał"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Magda Gessler.jpg",
+          "odp": "Magda Gessler"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Marcin Gortat.jpg",
+          "odp": "Marcin Gortat"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Marcin Prokop.jpg",
+          "odp": "Marcin Prokop"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Mariusz Pudzianowski.jpg",
+          "odp": "Mariusz Pudzianowski"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Małgorzata Kożuchowska.jpg",
+          "odp": "Małgorzata Kożuchowska"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Mike Tyson.jpg",
+          "odp": "Mike Tyson"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Morgan Freeman.jpg",
+          "odp": "Morgan Freeman"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/MrBeast.jpg",
+          "odp": "MrBeast"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Pedro Pascal.jpg",
+          "odp": "Pedro Pascal"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Robert Lewandowski.jpg",
+          "odp": "Robert Lewandowski"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Robert Makłowicz.jpg",
+          "odp": "Robert Makłowicz"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Scarlett Johansson.jpg",
+          "odp": "Scarlett Johansson"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Timothée Chalamet.jpg",
+          "odp": "Timothée Chalamet"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Tom Cruise.jpg",
+          "odp": "Tom Cruise"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Tom Hanks.jpg",
+          "odp": "Tom Hanks"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Tomasz Karolak.jpg",
+          "odp": "Tomasz Karolak"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Will Smith.jpg",
+          "odp": "Will Smith"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Wojciech Cejrowski.jpg",
+          "odp": "Wojciech Cejrowski"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Wojciech Szczęsny.jpg",
+          "odp": "Wojciech Szczęsny"
+        },
+        {
+          "plik": "zdjecia/12_Celebryci/Zendaya.jpg",
+          "odp": "Zendaya"
+        }
+      ]
+    },
+    {
+      "nazwa": "Zbliżenia",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/13_Zbliżenia/ananas.jpg",
+          "odp": "ananas",
+          "pelne": "zdjecia/13_Zbliżenia/ananas_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/banan.jpg",
+          "odp": "banan",
+          "pelne": "zdjecia/13_Zbliżenia/banan_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/biedronka.jpg",
+          "odp": "biedronka",
+          "pelne": "zdjecia/13_Zbliżenia/biedronka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/brokuł.jpg",
+          "odp": "brokuł",
+          "pelne": "zdjecia/13_Zbliżenia/brokuł_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/bułka.jpg",
+          "odp": "bułka",
+          "pelne": "zdjecia/13_Zbliżenia/bułka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/chleb.jpg",
+          "odp": "chleb",
+          "pelne": "zdjecia/13_Zbliżenia/chleb_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/cytryna.jpg",
+          "odp": "cytryna",
+          "pelne": "zdjecia/13_Zbliżenia/cytryna_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/dmuchawiec.jpg",
+          "odp": "dmuchawiec",
+          "pelne": "zdjecia/13_Zbliżenia/dmuchawiec_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/drewno.jpg",
+          "odp": "drewno",
+          "pelne": "zdjecia/13_Zbliżenia/drewno_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/dżins(tkanina).jpg",
+          "odp": "dżins(tkanina)",
+          "pelne": "zdjecia/13_Zbliżenia/dżins(tkanina)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/gitara.jpg",
+          "odp": "gitara",
+          "pelne": "zdjecia/13_Zbliżenia/gitara_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/gumka.jpg",
+          "odp": "gumka",
+          "pelne": "zdjecia/13_Zbliżenia/gumka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/iskry.jpg",
+          "odp": "iskry",
+          "pelne": "zdjecia/13_Zbliżenia/iskry_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/jabłka.jpg",
+          "odp": "jabłka",
+          "pelne": "zdjecia/13_Zbliżenia/jabłka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/kawa.jpg",
+          "odp": "kawa",
+          "pelne": "zdjecia/13_Zbliżenia/kawa_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/kiwi.jpg",
+          "odp": "kiwi",
+          "pelne": "zdjecia/13_Zbliżenia/kiwi_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/kora drzewa.jpg",
+          "odp": "kora drzewa",
+          "pelne": "zdjecia/13_Zbliżenia/kora drzewa_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/kot.jpg",
+          "odp": "kot",
+          "pelne": "zdjecia/13_Zbliżenia/kot_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/kurki.jpg",
+          "odp": "kurki",
+          "pelne": "zdjecia/13_Zbliżenia/kurki_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/linie papilarne.jpg",
+          "odp": "linie papilarne",
+          "pelne": "zdjecia/13_Zbliżenia/linie papilarne_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/liść.jpg",
+          "odp": "liść",
+          "pelne": "zdjecia/13_Zbliżenia/liść_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/ludzkie oko.jpg",
+          "odp": "ludzkie oko",
+          "pelne": "zdjecia/13_Zbliżenia/ludzkie oko_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/lód.jpg",
+          "odp": "lód",
+          "pelne": "zdjecia/13_Zbliżenia/lód_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/mech.jpg",
+          "odp": "mech",
+          "pelne": "zdjecia/13_Zbliżenia/mech_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/motyl.jpg",
+          "odp": "motyl",
+          "pelne": "zdjecia/13_Zbliżenia/motyl_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/muchomor.jpg",
+          "odp": "muchomor",
+          "pelne": "zdjecia/13_Zbliżenia/muchomor_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/ośmiornica.jpg",
+          "odp": "ośmiornica",
+          "pelne": "zdjecia/13_Zbliżenia/ośmiornica_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/pajęczyna(rosa).jpg",
+          "odp": "pajęczyna(rosa)",
+          "pelne": "zdjecia/13_Zbliżenia/pajęczyna(rosa)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/paw.jpg",
+          "odp": "paw",
+          "pelne": "zdjecia/13_Zbliżenia/paw_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/pióra.jpg",
+          "odp": "pióra",
+          "pelne": "zdjecia/13_Zbliżenia/pióra_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/pszczoła.jpg",
+          "odp": "pszczoła",
+          "pelne": "zdjecia/13_Zbliżenia/pszczoła_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/skóra węża(łuski).jpg",
+          "odp": "skóra węża(łuski)",
+          "pelne": "zdjecia/13_Zbliżenia/skóra węża(łuski)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/stokrotka.jpg",
+          "odp": "stokrotka",
+          "pelne": "zdjecia/13_Zbliżenia/stokrotka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/szpic kredki(rysik).jpg",
+          "odp": "szpic kredki(rysik)",
+          "pelne": "zdjecia/13_Zbliżenia/szpic kredki(rysik)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/szyszka.jpg",
+          "odp": "szyszka",
+          "pelne": "zdjecia/13_Zbliżenia/szyszka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/tosty.jpg",
+          "odp": "tosty",
+          "pelne": "zdjecia/13_Zbliżenia/tosty_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/truskawka.jpg",
+          "odp": "truskawka",
+          "pelne": "zdjecia/13_Zbliżenia/truskawka_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/tygrys.jpg",
+          "odp": "tygrys",
+          "pelne": "zdjecia/13_Zbliżenia/tygrys_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/zapałki(siarka).jpg",
+          "odp": "zapałki(siarka)",
+          "pelne": "zdjecia/13_Zbliżenia/zapałki(siarka)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/Ślimak(muszla).jpg",
+          "odp": "Ślimak(muszla)",
+          "pelne": "zdjecia/13_Zbliżenia/Ślimak(muszla)_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/śnieg.jpg",
+          "odp": "śnieg",
+          "pelne": "zdjecia/13_Zbliżenia/śnieg_pelne.jpg"
+        },
+        {
+          "plik": "zdjecia/13_Zbliżenia/żyrafa.jpg",
+          "odp": "żyrafa",
+          "pelne": "zdjecia/13_Zbliżenia/żyrafa_pelne.jpg"
+        }
+      ]
+    },
+    {
+      "nazwa": "Zawody",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/14_Zawody/Architekt.jpg",
+          "odp": "Architekt"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Astronauta.jpg",
+          "odp": "Astronauta"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Barista.jpg",
+          "odp": "Barista"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Bibliotekarz.jpg",
+          "odp": "Bibliotekarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/DJ.jpg",
+          "odp": "DJ"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Dentysta.jpg",
+          "odp": "Dentysta"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Dziennikarz.jpg",
+          "odp": "Dziennikarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Elektryk.jpg",
+          "odp": "Elektryk"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Farmaceuta(Aptekarz).jpg",
+          "odp": "Farmaceuta(Aptekarz)"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Fotograf.jpg",
+          "odp": "Fotograf"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Fryzjer.jpg",
+          "odp": "Fryzjer"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Hydraulik.jpg",
+          "odp": "Hydraulik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Kasjer.jpg",
+          "odp": "Kasjer"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Kelner.jpg",
+          "odp": "Kelner"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Kierowca autobusu.jpg",
+          "odp": "Kierowca autobusu"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Kominiarz.jpg",
+          "odp": "Kominiarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Krawiec.jpg",
+          "odp": "Krawiec"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Kucharz.jpg",
+          "odp": "Kucharz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Lekarz.jpg",
+          "odp": "Lekarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Listonosz(Kurier).jpg",
+          "odp": "Listonosz(Kurier)"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Mechanik samochodowy.jpg",
+          "odp": "Mechanik samochodowy"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Murarz.jpg",
+          "odp": "Murarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Muzyk.jpg",
+          "odp": "Muzyk"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Naukowiec.jpg",
+          "odp": "Naukowiec"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Ogrodnik.jpg",
+          "odp": "Ogrodnik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Piekarz.jpg",
+          "odp": "Piekarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Pilot.jpg",
+          "odp": "Pilot"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Policjant.jpg",
+          "odp": "Policjant"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Prawnik.jpg",
+          "odp": "Prawnik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Programista.jpg",
+          "odp": "Programista"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Ratownik medyczny.jpg",
+          "odp": "Ratownik medyczny"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Ratownik.jpg",
+          "odp": "Ratownik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Robotnik budowlany.jpg",
+          "odp": "Robotnik budowlany"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Rolnik.jpg",
+          "odp": "Rolnik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Rzeźnik.jpg",
+          "odp": "Rzeźnik"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Spawacz.jpg",
+          "odp": "Spawacz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Stewardessa.jpg",
+          "odp": "Stewardessa"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Stolarz.jpg",
+          "odp": "Stolarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Strażak.jpg",
+          "odp": "Strażak"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Sędzia.jpg",
+          "odp": "Sędzia"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Taksówkarz.jpg",
+          "odp": "Taksówkarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Weterynarz.jpg",
+          "odp": "Weterynarz"
+        },
+        {
+          "plik": "zdjecia/14_Zawody/Żołnierz.jpg",
+          "odp": "Żołnierz"
+        }
+      ]
+    },
+    {
+      "nazwa": "Flagi",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/15_Flagi/Afganistan.jpg",
+          "odp": "Afganistan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Albania.jpg",
+          "odp": "Albania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Algieria.jpg",
+          "odp": "Algieria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Angola.jpg",
+          "odp": "Angola"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Arabia Saudyjska.jpg",
+          "odp": "Arabia Saudyjska"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Argentyna.jpg",
+          "odp": "Argentyna"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Armenia.jpg",
+          "odp": "Armenia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Australia.jpg",
+          "odp": "Australia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Austria.jpg",
+          "odp": "Austria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Azerbejdżan.jpg",
+          "odp": "Azerbejdżan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Bangladesz.jpg",
+          "odp": "Bangladesz"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Belgia.jpg",
+          "odp": "Belgia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Białoruś.jpg",
+          "odp": "Białoruś"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Boliwia.jpg",
+          "odp": "Boliwia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Bośnia i Hercegowina.jpg",
+          "odp": "Bośnia i Hercegowina"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Brazylia.jpg",
+          "odp": "Brazylia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Bułgaria.jpg",
+          "odp": "Bułgaria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Chile.jpg",
+          "odp": "Chile"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Chiny.jpg",
+          "odp": "Chiny"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Chorwacja.jpg",
+          "odp": "Chorwacja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Czarnogóra.jpg",
+          "odp": "Czarnogóra"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Czechy.jpg",
+          "odp": "Czechy"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Dania.jpg",
+          "odp": "Dania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Demokratyczna Republika Konga.jpg",
+          "odp": "Demokratyczna Republika Konga"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Dominikana.jpg",
+          "odp": "Dominikana"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Egipt.jpg",
+          "odp": "Egipt"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Ekwador.jpg",
+          "odp": "Ekwador"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Estonia.jpg",
+          "odp": "Estonia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Etiopia.jpg",
+          "odp": "Etiopia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Filipiny.jpg",
+          "odp": "Filipiny"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Finlandia.jpg",
+          "odp": "Finlandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Francja.jpg",
+          "odp": "Francja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Ghana.jpg",
+          "odp": "Ghana"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Grecja.jpg",
+          "odp": "Grecja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Gruzja.jpg",
+          "odp": "Gruzja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Gwatemala.jpg",
+          "odp": "Gwatemala"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Haiti.jpg",
+          "odp": "Haiti"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Hiszpania.jpg",
+          "odp": "Hiszpania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Holandia.jpg",
+          "odp": "Holandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Indie.jpg",
+          "odp": "Indie"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Indonezja.jpg",
+          "odp": "Indonezja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Irak.jpg",
+          "odp": "Irak"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Iran.jpg",
+          "odp": "Iran"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Irlandia.jpg",
+          "odp": "Irlandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Islandia.jpg",
+          "odp": "Islandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Izrael.jpg",
+          "odp": "Izrael"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Jamajka.jpg",
+          "odp": "Jamajka"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Japonia.jpg",
+          "odp": "Japonia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Jemen.jpg",
+          "odp": "Jemen"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Jordania.jpg",
+          "odp": "Jordania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kambodża.jpg",
+          "odp": "Kambodża"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kamerun.jpg",
+          "odp": "Kamerun"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kanada.jpg",
+          "odp": "Kanada"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Katar.jpg",
+          "odp": "Katar"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kazachstan.jpg",
+          "odp": "Kazachstan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kenia.jpg",
+          "odp": "Kenia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kolumbia.jpg",
+          "odp": "Kolumbia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Korea Południowa.jpg",
+          "odp": "Korea Południowa"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Korea Północna.jpg",
+          "odp": "Korea Północna"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kostaryka.jpg",
+          "odp": "Kostaryka"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kuba.jpg",
+          "odp": "Kuba"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Kuwejt.jpg",
+          "odp": "Kuwejt"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Liban.jpg",
+          "odp": "Liban"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Libia.jpg",
+          "odp": "Libia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Litwa.jpg",
+          "odp": "Litwa"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Macedonia Północna.jpg",
+          "odp": "Macedonia Północna"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Madagaskar.jpg",
+          "odp": "Madagaskar"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Malezja.jpg",
+          "odp": "Malezja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Maroko.jpg",
+          "odp": "Maroko"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Meksyk.jpg",
+          "odp": "Meksyk"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Mjanma (Birma).jpg",
+          "odp": "Mjanma (Birma)"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Mongolia.jpg",
+          "odp": "Mongolia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Mozambik.jpg",
+          "odp": "Mozambik"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Mołdawia.jpg",
+          "odp": "Mołdawia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Namibia.jpg",
+          "odp": "Namibia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Nepal.jpg",
+          "odp": "Nepal"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Niemcy.jpg",
+          "odp": "Niemcy"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Nigeria.jpg",
+          "odp": "Nigeria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Norwegia.jpg",
+          "odp": "Norwegia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Nowa Zelandia.jpg",
+          "odp": "Nowa Zelandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Oman.jpg",
+          "odp": "Oman"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Pakistan.jpg",
+          "odp": "Pakistan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Panama.jpg",
+          "odp": "Panama"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Papua-Nowa Gwinea.jpg",
+          "odp": "Papua Nowa Gwinea"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Paragwaj.jpg",
+          "odp": "Paragwaj"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Peru.jpg",
+          "odp": "Peru"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Polska.jpg",
+          "odp": "Polska"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Portugalia.jpg",
+          "odp": "Portugalia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Republika Południowej Afryki.jpg",
+          "odp": "Republika Południowej Afryki"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Rosja.jpg",
+          "odp": "Rosja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Rumunia.jpg",
+          "odp": "Rumunia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Senegal.jpg",
+          "odp": "Senegal"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Serbia.jpg",
+          "odp": "Serbia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Singapur.jpg",
+          "odp": "Singapur"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Sri Lanka.jpg",
+          "odp": "Sri Lanka"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Stany Zjednoczone.jpg",
+          "odp": "Stany Zjednoczone"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Sudan.jpg",
+          "odp": "Sudan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Syria.jpg",
+          "odp": "Syria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Szwajcaria.jpg",
+          "odp": "Szwajcaria"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Szwecja.jpg",
+          "odp": "Szwecja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Słowacja.jpg",
+          "odp": "Słowacja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Słowenia.jpg",
+          "odp": "Słowenia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Tajlandia.jpg",
+          "odp": "Tajlandia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Tajwan.jpg",
+          "odp": "Tajwan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Tanzania.jpg",
+          "odp": "Tanzania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Tunezja.jpg",
+          "odp": "Tunezja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Turcja.jpg",
+          "odp": "Turcja"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Uganda.jpg",
+          "odp": "Uganda"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Ukraina.jpg",
+          "odp": "Ukraina"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Urugwaj.jpg",
+          "odp": "Urugwaj"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Uzbekistan.jpg",
+          "odp": "Uzbekistan"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Wenezuela.jpg",
+          "odp": "Wenezuela"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Wielka Brytania.jpg",
+          "odp": "Wielka Brytania"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Wietnam.jpg",
+          "odp": "Wietnam"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Węgry.jpg",
+          "odp": "Węgry"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Włochy.jpg",
+          "odp": "Włochy"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Zambia.jpg",
+          "odp": "Zambia"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Zimbabwe.jpg",
+          "odp": "Zimbabwe"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Zjednoczone Emiraty Arabskie.jpg",
+          "odp": "Zjednoczone Emiraty Arabskie"
+        },
+        {
+          "plik": "zdjecia/15_Flagi/Łotwa.jpg",
+          "odp": "Łotwa"
+        }
+      ]
+    },
+    {
+      "nazwa": "Sport",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/16_Sport/Badminton.jpg",
+          "odp": "Badminton"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Baseball.jpg",
+          "odp": "Baseball"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Bieganie.jpg",
+          "odp": "Bieganie"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Boks.jpg",
+          "odp": "Boks"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Curling.jpg",
+          "odp": "Curling"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Deskorolka.jpg",
+          "odp": "Deskorolka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Futbol amerykański.jpg",
+          "odp": "Futbol amerykański"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Gimnastyka.jpg",
+          "odp": "Gimnastyka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Golf.jpg",
+          "odp": "Golf"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Gwizdek.jpg",
+          "odp": "Gwizdek"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Hantle.jpg",
+          "odp": "Hantle"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Hokej na lodzie.jpg",
+          "odp": "Hokej na lodzie"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Jeździectwo.jpg",
+          "odp": "Jeździectwo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Judo.jpg",
+          "odp": "Judo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Kolarstwo.jpg",
+          "odp": "Kolarstwo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Koszykówka.jpg",
+          "odp": "Koszykówka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Kręgle.jpg",
+          "odp": "Kręgle"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Medal.jpg",
+          "odp": "Medal"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Narciarstwo.jpg",
+          "odp": "Narciarstwo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Piłka nożna.jpg",
+          "odp": "Piłka nożna"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Piłka ręczna.jpg",
+          "odp": "Piłka ręczna"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Podnoszenie ciężarów.jpg",
+          "odp": "Podnoszenie ciężarów"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Puchar.jpg",
+          "odp": "Puchar"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Pływanie.jpg",
+          "odp": "Pływanie"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Rugby.jpg",
+          "odp": "Rugby"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Rzut oszczepem.jpg",
+          "odp": "Rzut oszczepem"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Rzutki.jpg",
+          "odp": "Rzutki"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Siatkówka.jpg",
+          "odp": "Siatkówka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Skok o tyczce.jpg",
+          "odp": "Skok o tyczce"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Skoki do wody.jpg",
+          "odp": "Skoki do wody"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Skoki narciarskie.jpg",
+          "odp": "Skoki narciarskie"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Snowboarding.jpg",
+          "odp": "Snowboarding"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Surfing.jpg",
+          "odp": "Surfing"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Szermierka.jpg",
+          "odp": "Szermierka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Tenis stołowy.jpg",
+          "odp": "Tenis stołowy"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Tenis.jpg",
+          "odp": "Tenis"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Wspinaczka.jpg",
+          "odp": "Wspinaczka"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Wędkarstwo.jpg",
+          "odp": "Wędkarstwo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Łucznictwo.jpg",
+          "odp": "Łucznictwo"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Łyżwiarstwo figurowe.jpg",
+          "odp": "Łyżwiarstwo figurowe"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Łyżwy.jpg",
+          "odp": "Łyżwy"
+        },
+        {
+          "plik": "zdjecia/16_Sport/Żeglarstwo.jpg",
+          "odp": "Żeglarstwo"
+        }
+      ]
+    },
+    {
+      "nazwa": "Przyroda",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/17_Przyroda/Bagno.jpg",
+          "odp": "Bagno"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Bambus.jpg",
+          "odp": "Bambus"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Droga Mleczna.jpg",
+          "odp": "Droga Mleczna"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Dżungla.jpg",
+          "odp": "Dżungla"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Fale.jpg",
+          "odp": "Fale"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Gejzer.jpg",
+          "odp": "Gejzer"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Grzyb.jpg",
+          "odp": "Grzyb"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Góra lodowa.jpg",
+          "odp": "Góra lodowa"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Góra.jpg",
+          "odp": "Góra"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Jaskinia.jpg",
+          "odp": "Jaskinia"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Jezioro.jpg",
+          "odp": "Jezioro"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Kaktus.jpg",
+          "odp": "Kaktus"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Kanion.jpg",
+          "odp": "Kanion"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Koniczyna.jpg",
+          "odp": "Koniczyna"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Księżyc.jpg",
+          "odp": "Księżyc"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Las.jpg",
+          "odp": "Las"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Lawenda.jpg",
+          "odp": "Lawenda"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Lilia wodna.jpg",
+          "odp": "Lilia wodna"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Liść.jpg",
+          "odp": "Liść"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Mak.jpg",
+          "odp": "Mak"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Mgła.jpg",
+          "odp": "Mgła"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Palma.jpg",
+          "odp": "Palma"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Paproć.jpg",
+          "odp": "Paproć"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Piorun.jpg",
+          "odp": "Piorun"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Plaża.jpg",
+          "odp": "Plaża"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Ptasie gniazdo.jpg",
+          "odp": "Ptasie gniazdo"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Pustynia.jpg",
+          "odp": "Pustynia"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Płatek śniegu.jpg",
+          "odp": "Płatek śniegu"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Rafa koralowa.jpg",
+          "odp": "Rafa koralowa"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Rzeka.jpg",
+          "odp": "Rzeka"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Róża.jpg",
+          "odp": "Róża"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Sopel lodu.jpg",
+          "odp": "Sopel lodu"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Stokrotka.jpg",
+          "odp": "Stokrotka"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Szyszka.jpg",
+          "odp": "Szyszka"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Słonecznik.jpg",
+          "odp": "Słonecznik"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Tornado.jpg",
+          "odp": "Tornado"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Tulipan.jpg",
+          "odp": "Tulipan"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Tęcza.jpg",
+          "odp": "Tęcza"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Wodospad.jpg",
+          "odp": "Wodospad"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Wulkan.jpg",
+          "odp": "Wulkan"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Zachód słońca.jpg",
+          "odp": "Zachód słońca"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Zorza polarna.jpg",
+          "odp": "Zorza polarna"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Łąka.jpg",
+          "odp": "Łąka"
+        },
+        {
+          "plik": "zdjecia/17_Przyroda/Żołądź.jpg",
+          "odp": "Żołądź"
+        }
+      ]
+    },
+    {
+      "nazwa": "Zabytki",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/18_Zabytki/Akropol.jpg",
+          "odp": "Akropol"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Auschwitz.jpg",
+          "odp": "Auschwitz"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Biały Dom.jpg",
+          "odp": "Biały Dom"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Big Ben.jpg",
+          "odp": "Big Ben"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Brama Brandenburska.jpg",
+          "odp": "Brama Brandenburska"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Burdż Chalifa.jpg",
+          "odp": "Burdż Chalifa"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Chrystus Odkupiciel.jpg",
+          "odp": "Chrystus Odkupiciel"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Empire State Building.jpg",
+          "odp": "Empire State Building"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Golden Gate.jpg",
+          "odp": "Golden Gate"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Góra Rushmore.jpg",
+          "odp": "Góra Rushmore"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Koloseum.jpg",
+          "odp": "Koloseum"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Koloseum__2.jpg",
+          "odp": "Koloseum"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Kopalnia soli w Wieliczce.jpg",
+          "odp": "Kopalnia soli w Wieliczce"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Krzywa Wieża w Pizie.jpg",
+          "odp": "Krzywa Wieża w Pizie"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Krzywa Wieża w Pizie__2.jpg",
+          "odp": "Krzywa Wieża w Pizie"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Luwr.jpg",
+          "odp": "Luwr"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Machu Picchu.jpg",
+          "odp": "Machu Picchu"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Notre-Dame.jpg",
+          "odp": "Notre Dame"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Opera w Sydney.jpg",
+          "odp": "Opera w Sydney"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Panteon.jpg",
+          "odp": "Panteon"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Pałac Kultury i Nauki.jpg",
+          "odp": "Pałac Kultury i Nauki"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Petra.jpg",
+          "odp": "Petra"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Piramidy w Gizie.jpg",
+          "odp": "Piramidy w Gizie"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Sagrada Familia.jpg",
+          "odp": "Sagrada Familia"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Sfinks.jpg",
+          "odp": "Sfinks"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Smok Wawelski.jpg",
+          "odp": "Smok Wawelski"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Statua Wolności.jpg",
+          "odp": "Statua Wolności"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Stonehenge.jpg",
+          "odp": "Stonehenge"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Syrenka Warszawska.jpg",
+          "odp": "Syrenka Warszawska"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Tadż Mahal.jpg",
+          "odp": "Tadż Mahal"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Tower Bridge.jpg",
+          "odp": "Tower Bridge"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Wielki Mur Chiński.jpg",
+          "odp": "Wielki Mur Chiński"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Wieża Eiffla.jpg",
+          "odp": "Wieża Eiffla"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Zamek na Wawelu.jpg",
+          "odp": "Zamek na Wawelu"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Zamek w Malborku.jpg",
+          "odp": "Zamek w Malborku"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Łuk Triumfalny.jpg",
+          "odp": "Łuk Triumfalny"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Ściana Płaczu.jpg",
+          "odp": "Ściana Płaczu"
+        },
+        {
+          "plik": "zdjecia/18_Zabytki/Żuraw Gdański.jpg",
+          "odp": "Żuraw Gdański"
+        }
+      ]
+    },
+    {
+      "nazwa": "Polska",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/19_Polska/Adam Mickiewicz.jpg",
+          "odp": "Adam Mickiewicz"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Bolesław I Chrobry.jpg",
+          "odp": "Bolesław I Chrobry"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Flaga Polski.jpg",
+          "odp": "Flaga Polski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Fryderyk Chopin.jpg",
+          "odp": "Fryderyk Chopin"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Godło Polski.jpg",
+          "odp": "Godło Polski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Hel.jpg",
+          "odp": "Hel"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Husarz.jpg",
+          "odp": "Husarz"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Ignacy Jan Paderewski.jpg",
+          "odp": "Ignacy Jan Paderewski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Jan Kochanowski.jpg",
+          "odp": "Jan Kochanowski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Jan Paweł II.jpg",
+          "odp": "Jan Paweł II"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Józef Piłsudski.jpg",
+          "odp": "Józef Piłsudski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Kazimierz Wielki.jpg",
+          "odp": "Kazimierz Wielki"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Kolumna Zygmunta w Warszawie.jpg",
+          "odp": "Kolumna Zygmunta w Warszawie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Kopiec Kościuszki w Krakowie.jpg",
+          "odp": "Kopiec Kościuszki w Krakowie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Koziołki poznańskie.jpg",
+          "odp": "Koziołki poznańskie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Krasnale Wrocławskie.jpg",
+          "odp": "Krasnale Wrocławskie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Królowa Jadwiga Andegaweńska.jpg",
+          "odp": "Królowa Jadwiga Andegaweńska"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Lech Wałęsa.jpg",
+          "odp": "Lech Wałęsa"
+        },
+        {
+          "plik": "zdjecia/19_Polska/MIeszko I.jpg",
+          "odp": "MIeszko I"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Maluch.jpg",
+          "odp": "Maluch"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Maria Skłodowska-Curie.jpg",
+          "odp": "Maria Skłodowska Curie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Morskie Oko.jpg",
+          "odp": "Morskie Oko"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Polska waluta(złotówki).jpg",
+          "odp": "Polska waluta(złotówki)"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Pustynia Błędowska.jpg",
+          "odp": "Pustynia Błędowska"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Rejtan - Upadek Polski.jpg",
+          "odp": "Rejtan   Upadek Polski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Robert Lewandowski.jpg",
+          "odp": "Robert Lewandowski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Roman Dmowski.jpg",
+          "odp": "Roman Dmowski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Rozbiory Polski.jpg",
+          "odp": "Rozbiory Polski"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Rynek Wrocławia(Wrocław).jpg",
+          "odp": "Rynek Wrocławia(Wrocław)"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Sarmatyzm.jpg",
+          "odp": "Sarmatyzm"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Stadion Narodowy.jpg",
+          "odp": "Stadion Narodowy"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Tadeusz Kościuszko.jpg",
+          "odp": "Tadeusz Kościuszko"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Taniec Polonez.jpg",
+          "odp": "Taniec Polonez"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Westerplatte.jpg",
+          "odp": "Westerplatte"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Zamek Królewski na Wawelu.jpg",
+          "odp": "Zamek Królewski na Wawelu"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Zamek Królewski w Warszawie.jpg",
+          "odp": "Zamek Królewski w Warszawie"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Śnieżka.jpg",
+          "odp": "Śnieżka"
+        },
+        {
+          "plik": "zdjecia/19_Polska/Żuraw gdański.jpg",
+          "odp": "Żuraw gdański"
+        },
+        {
+          "plik": "zdjecia/19_Polska/żubr.jpg",
+          "odp": "żubr"
+        }
+      ]
+    },
+    {
+      "nazwa": "Owoce",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/20_Owoce/Agrest.jpg",
+          "odp": "Agrest"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Ananas.jpg",
+          "odp": "Ananas"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Arbuz.jpg",
+          "odp": "Arbuz"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Awokado.jpg",
+          "odp": "Awokado"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Banan.jpg",
+          "odp": "Banan"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Borówki.jpg",
+          "odp": "Borówki"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Brzoskwinia.jpg",
+          "odp": "Brzoskwinia"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Cytryna.jpg",
+          "odp": "Cytryna"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Czarna porzeczka.jpg",
+          "odp": "Czarna porzeczka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Czereśnia.jpg",
+          "odp": "Czereśnia"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Czerwona porzeczka.jpg",
+          "odp": "Czerwona porzeczka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Daktyle.jpg",
+          "odp": "Daktyle"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Durian.jpg",
+          "odp": "Durian"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Dzika róża.jpg",
+          "odp": "Dzika róża"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Figa.jpg",
+          "odp": "Figa"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Granat.jpg",
+          "odp": "Granat"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Grejpfrut.jpg",
+          "odp": "Grejpfrut"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Gruszka.jpg",
+          "odp": "Gruszka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Guawa.jpg",
+          "odp": "Guawa"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Jabłko.jpg",
+          "odp": "Jabłko"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Jeżyna.jpg",
+          "odp": "Jeżyna"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Kiwi.jpg",
+          "odp": "Kiwi"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Kokos.jpg",
+          "odp": "Kokos"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Kumkwat.jpg",
+          "odp": "Kumkwat"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Liczi.jpg",
+          "odp": "Liczi"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Limonka.jpg",
+          "odp": "Limonka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Malina.jpg",
+          "odp": "Malina"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Mandarynka.jpg",
+          "odp": "Mandarynka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Mango.jpg",
+          "odp": "Mango"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Marakuja.jpg",
+          "odp": "Marakuja"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Melon.jpg",
+          "odp": "Melon"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Morela.jpg",
+          "odp": "Morela"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Nektarynka.jpg",
+          "odp": "Nektarynka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Oliwki.jpg",
+          "odp": "Oliwki"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Pigwa.jpg",
+          "odp": "Pigwa"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Pomarańcza.jpg",
+          "odp": "Pomarańcza"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Poziomka.jpg",
+          "odp": "Poziomka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Truskawka.jpg",
+          "odp": "Truskawka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Winogrona.jpg",
+          "odp": "Winogrona"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Śliwka.jpg",
+          "odp": "Śliwka"
+        },
+        {
+          "plik": "zdjecia/20_Owoce/Żurawina.jpg",
+          "odp": "Żurawina"
+        }
+      ]
+    },
+    {
+      "nazwa": "Gry",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/21_Gry/Among Us.jpg",
+          "odp": "Among Us"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Arc Riders.jpg",
+          "odp": "Arc Riders"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Assassin's Creed.jpg",
+          "odp": "Assassin's Creed"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Battlefield.jpg",
+          "odp": "Battlefield"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Chivalry.jpg",
+          "odp": "Chivalry"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Counter-Strike.jpg",
+          "odp": "Counter Strike"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Crash Bandicoot.jpg",
+          "odp": "Crash Bandicoot"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Cuphead.jpg",
+          "odp": "Cuphead"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Cyberpunk 2077.jpg",
+          "odp": "Cyberpunk 2077"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dark Souls.jpg",
+          "odp": "Dark Souls"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dead Cells.jpg",
+          "odp": "Dead Cells"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dead Island.jpg",
+          "odp": "Dead Island"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dead Space.jpg",
+          "odp": "Dead Space"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dead by Daylight.jpg",
+          "odp": "Dead by Daylight"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Death Stranding.jpg",
+          "odp": "Death Stranding"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Diablo.jpg",
+          "odp": "Diablo"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dishonored.jpg",
+          "odp": "Dishonored"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Doom.jpg",
+          "odp": "Doom"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Dying Light.jpg",
+          "odp": "Dying Light"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Elden Ring.jpg",
+          "odp": "Elden Ring"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Fall Guys.jpg",
+          "odp": "Fall Guys"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Fallout.jpg",
+          "odp": "Fallout"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Final Fantasy.jpg",
+          "odp": "Final Fantasy"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Fortnite.jpg",
+          "odp": "Fortnite"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Frostpunk.jpg",
+          "odp": "Frostpunk"
+        },
+        {
+          "plik": "zdjecia/21_Gry/GTA IV.jpg",
+          "odp": "GTA IV"
+        },
+        {
+          "plik": "zdjecia/21_Gry/GTA San Andreas.jpg",
+          "odp": "GTA San Andreas"
+        },
+        {
+          "plik": "zdjecia/21_Gry/GTA V.jpg",
+          "odp": "GTA V"
+        },
+        {
+          "plik": "zdjecia/21_Gry/GTA VI.jpg",
+          "odp": "GTA VI"
+        },
+        {
+          "plik": "zdjecia/21_Gry/GTA Vice City.jpg",
+          "odp": "GTA Vice City"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Genshin Impact.jpg",
+          "odp": "Genshin Impact"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Geometry Dash.jpg",
+          "odp": "Geometry Dash"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Ghost of Tsushima.jpg",
+          "odp": "Ghost of Tsushima"
+        },
+        {
+          "plik": "zdjecia/21_Gry/God of War.jpg",
+          "odp": "God of War"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Gothic.jpg",
+          "odp": "Gothic"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Green Hell.jpg",
+          "odp": "Green Hell"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Hades.jpg",
+          "odp": "Hades"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Half Life2.jpg",
+          "odp": "Half Life2"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Halo.jpg",
+          "odp": "Halo"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Helldivers.jpg",
+          "odp": "Helldivers"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Heroes of Might and Magic.jpg",
+          "odp": "Heroes of Might and Magic"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Hitman.jpg",
+          "odp": "Hitman"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Hollow Knight.jpg",
+          "odp": "Hollow Knight"
+        },
+        {
+          "plik": "zdjecia/21_Gry/It Takes Two.jpg",
+          "odp": "It Takes Two"
+        },
+        {
+          "plik": "zdjecia/21_Gry/League of Legends.jpg",
+          "odp": "League of Legends"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Left 4 Dead 2.jpg",
+          "odp": "Left 4 Dead 2"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Liars Bar.jpg",
+          "odp": "Liars Bar"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Mario.jpg",
+          "odp": "Mario"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Marvel Rivals.jpg",
+          "odp": "Marvel Rivals"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Metal Gear Solid.jpg",
+          "odp": "Metal Gear Solid"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Minecraft.jpg",
+          "odp": "Minecraft"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Mortal Kombat.jpg",
+          "odp": "Mortal Kombat"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Need for Speed.jpg",
+          "odp": "Need for Speed"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Overwatch.jpg",
+          "odp": "Overwatch"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Pac-Man.jpg",
+          "odp": "Pac Man"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Path of Exile.jpg",
+          "odp": "Path of Exile"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Payday.jpg",
+          "odp": "Payday"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Pokemon.jpg",
+          "odp": "Pokemon"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Portal.jpg",
+          "odp": "Portal"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Raft.jpg",
+          "odp": "Raft"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Rayman.jpg",
+          "odp": "Rayman"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Red Dead Redemption.jpg",
+          "odp": "Red Dead Redemption"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Resident Evil.jpg",
+          "odp": "Resident Evil"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Rocket League.jpg",
+          "odp": "Rocket League"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Sekiro.jpg",
+          "odp": "Sekiro"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Skyrim.jpg",
+          "odp": "Skyrim"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Sonic.jpg",
+          "odp": "Sonic"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Stardew Valley.jpg",
+          "odp": "Stardew Valley"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Subnautica.jpg",
+          "odp": "Subnautica"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Superhot.jpg",
+          "odp": "Superhot"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Team Fortress 2.jpg",
+          "odp": "Team Fortress 2"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Terraria.jpg",
+          "odp": "Terraria"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Tetris.jpg",
+          "odp": "Tetris"
+        },
+        {
+          "plik": "zdjecia/21_Gry/The Binding of Isaac.jpg",
+          "odp": "The Binding of Isaac"
+        },
+        {
+          "plik": "zdjecia/21_Gry/The Forest.jpg",
+          "odp": "The Forest"
+        },
+        {
+          "plik": "zdjecia/21_Gry/The Last of Us.jpg",
+          "odp": "The Last of Us"
+        },
+        {
+          "plik": "zdjecia/21_Gry/The Legend of Zelda.jpg",
+          "odp": "The Legend of Zelda"
+        },
+        {
+          "plik": "zdjecia/21_Gry/The Sims.jpg",
+          "odp": "The Sims"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Tomb Rider.jpg",
+          "odp": "Tomb Rider"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Undertale.jpg",
+          "odp": "Undertale"
+        },
+        {
+          "plik": "zdjecia/21_Gry/War Thunder.jpg",
+          "odp": "War Thunder"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Warhammer.jpg",
+          "odp": "Warhammer"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Wiedźmin 3.jpg",
+          "odp": "Wiedźmin 3"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Wolfenstein.jpg",
+          "odp": "Wolfenstein"
+        },
+        {
+          "plik": "zdjecia/21_Gry/World of Tanks.jpg",
+          "odp": "World of Tanks"
+        },
+        {
+          "plik": "zdjecia/21_Gry/World of Warcraft.jpg",
+          "odp": "World of Warcraft"
+        },
+        {
+          "plik": "zdjecia/21_Gry/Wormsy.jpg",
+          "odp": "Wormsy"
+        },
+        {
+          "plik": "zdjecia/21_Gry/osu!.jpg",
+          "odp": "osu!"
+        }
+      ]
+    },
+    {
+      "nazwa": "Historia",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/22_Historia/Abraham Lincoln.jpg",
+          "odp": "Abraham Lincoln"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Albert Einstein.jpg",
+          "odp": "Albert Einstein"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Bitwa o Anglię.jpg",
+          "odp": "Bitwa o Anglię"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Bitwa pod Grunwaldem.jpg",
+          "odp": "Bitwa pod Grunwaldem"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Bracia Wright.jpg",
+          "odp": "Bracia Wright"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Czarna śmierć(epidemia Dżumy).jpg",
+          "odp": "Czarna śmierć(epidemia Dżumy)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Isaac Newton.jpg",
+          "odp": "Isaac Newton"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Józef Stalin.jpg",
+          "odp": "Józef Stalin"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Katastrofa Smoleńska.jpg",
+          "odp": "Katastrofa Smoleńska"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Katastrofa w Czarnobylu.jpg",
+          "odp": "Katastrofa w Czarnobylu"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Konstytucja 3 maja.jpg",
+          "odp": "Konstytucja 3 maja"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Leonardo da Vinci.jpg",
+          "odp": "Leonardo da Vinci"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Lądowanie na księżycu(misja Apollo).jpg",
+          "odp": "Lądowanie na księżycu(misja Apollo)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Lądowanie w Normandii.jpg",
+          "odp": "Lądowanie w Normandii"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Mahatma Gandhi.jpg",
+          "odp": "Mahatma Gandhi"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Napoleon Bonaparte.jpg",
+          "odp": "Napoleon Bonaparte"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Nikola Tesla.jpg",
+          "odp": "Nikola Tesla"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Obalenie Komunizmu(Lech Wałęsa).jpg",
+          "odp": "Obalenie Komunizmu(Lech Wałęsa)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Odkrycie Ameryki(Krzysztof Kolumb).jpg",
+          "odp": "Odkrycie Ameryki(Krzysztof Kolumb)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Powstanie Warszawskie.jpg",
+          "odp": "Powstanie Warszawskie"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Proces norymberski.jpg",
+          "odp": "Proces norymberski"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Rewolucja francuska.jpg",
+          "odp": "Rewolucja francuska"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Rewolucja przemysłowa.jpg",
+          "odp": "Rewolucja przemysłowa"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Rozwiązanie Enigmy.jpg",
+          "odp": "Rozwiązanie Enigmy"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Stan wojenny(Wojciech Jaruzelski).jpg",
+          "odp": "Stan wojenny(Wojciech Jaruzelski)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Teoria Heliocentryczna(Mikołaj Kopernik).jpg",
+          "odp": "Teoria Heliocentryczna(Mikołaj Kopernik)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Teoria ewolucji(Karol Darwin).jpg",
+          "odp": "Teoria ewolucji(Karol Darwin)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Wojna trojańska.jpg",
+          "odp": "Wojna trojańska"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Wybór Jana Pawła II.jpg",
+          "odp": "Wybór Jana Pawła II"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Wynalezienie druku(Gutenberg).jpg",
+          "odp": "Wynalezienie druku(Gutenberg)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Wynalezienie żarówki(Thomas Edison).jpg",
+          "odp": "Wynalezienie żarówki(Thomas Edison)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Włodzimierz Lenin.jpg",
+          "odp": "Włodzimierz Lenin"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Zabójstwo Cezara.jpg",
+          "odp": "Zabójstwo Cezara"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Zamach w Sarajewie(wybuch I WŚ).jpg",
+          "odp": "Zamach w Sarajewie(wybuch I WŚ)"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Zatonięcie Titanica.jpg",
+          "odp": "Zatonięcie Titanica"
+        },
+        {
+          "plik": "zdjecia/22_Historia/Zrzucenie bomby atomowej(Hiroszima, Nagasaki).jpg",
+          "odp": "Zrzucenie bomby atomowej(Hiroszima, Nagasaki)"
+        }
+      ]
+    },
+    {
+      "nazwa": "Elektronika",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/23_Elektronika/Aparat fotograficzny.jpg",
+          "odp": "Aparat fotograficzny"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Baterie.jpg",
+          "odp": "Baterie"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Czajnik elektryczny.jpg",
+          "odp": "Czajnik elektryczny"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Dron.jpg",
+          "odp": "Dron"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Drukarka 3D.jpg",
+          "odp": "Drukarka 3D"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Drukarka.jpg",
+          "odp": "Drukarka"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Dysk zewnętrzny.jpg",
+          "odp": "Dysk zewnętrzny"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Dyskietka.jpg",
+          "odp": "Dyskietka"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Gogle VR.jpg",
+          "odp": "Gogle VR"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Gramofon.jpg",
+          "odp": "Gramofon"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Głośniki.jpg",
+          "odp": "Głośniki"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Kabel USB.jpg",
+          "odp": "Kabel USB"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Kamera.jpg",
+          "odp": "Kamera"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Karta pamięci.jpg",
+          "odp": "Karta pamięci"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Kaseta magnetofonowa.jpg",
+          "odp": "Kaseta magnetofonowa"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Klawiatura.jpg",
+          "odp": "Klawiatura"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Komputer stacjonarny(PC).jpg",
+          "odp": "Komputer stacjonarny(PC)"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Konsola do gier.jpg",
+          "odp": "Konsola do gier"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Krótkofalówka.jpg",
+          "odp": "Krótkofalówka"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Laptop.jpg",
+          "odp": "Laptop"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Mikrofon.jpg",
+          "odp": "Mikrofon"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Monitor.jpg",
+          "odp": "Monitor"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Myszka komputerowa.jpg",
+          "odp": "Myszka komputerowa"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Nawigacja.jpg",
+          "odp": "Nawigacja"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Odkurzacz automatyczny.jpg",
+          "odp": "Odkurzacz automatyczny"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Odkurzacz.jpg",
+          "odp": "Odkurzacz"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Pad.jpg",
+          "odp": "Pad"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Pendrive.jpg",
+          "odp": "Pendrive"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Pilot.jpg",
+          "odp": "Pilot"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Powerbank.jpg",
+          "odp": "Powerbank"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Pralka.jpg",
+          "odp": "Pralka"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Projektor.jpg",
+          "odp": "Projektor"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Radio samochodowe.jpg",
+          "odp": "Radio samochodowe"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Radio.jpg",
+          "odp": "Radio"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Router.jpg",
+          "odp": "Router"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Skaner.jpg",
+          "odp": "Skaner"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Smartfon.jpg",
+          "odp": "Smartfon"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Smartwatch.jpg",
+          "odp": "Smartwatch"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Suszarka do włosów.jpg",
+          "odp": "Suszarka do włosów"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Szczoteczka elektryczna.jpg",
+          "odp": "Szczoteczka elektryczna"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Słuchawki bezprzewodowe.jpg",
+          "odp": "Słuchawki bezprzewodowe"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Słuchawki.jpg",
+          "odp": "Słuchawki"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Tablet.jpg",
+          "odp": "Tablet"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Telewizor.jpg",
+          "odp": "Telewizor"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Toster.jpg",
+          "odp": "Toster"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Ładowarka indukcyjna.jpg",
+          "odp": "Ładowarka indukcyjna"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Ładowarka samochodowa.jpg",
+          "odp": "Ładowarka samochodowa"
+        },
+        {
+          "plik": "zdjecia/23_Elektronika/Ładowarka.jpg",
+          "odp": "Ładowarka"
+        }
+      ]
+    },
+    {
+      "nazwa": "Ubrania i dodatki",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Baleriny.jpg",
+          "odp": "Baleriny"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Beret.jpg",
+          "odp": "Beret"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Bikini.jpg",
+          "odp": "Bikini"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Biustonosz.jpg",
+          "odp": "Biustonosz"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Bluza z kapturem.jpg",
+          "odp": "Bluza z kapturem"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Bransoletka.jpg",
+          "odp": "Bransoletka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Buty Trekkingowe(górskie).jpg",
+          "odp": "Buty Trekkingowe(górskie)"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Crocsy.jpg",
+          "odp": "Crocsy"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Cylinder.jpg",
+          "odp": "Cylinder"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Czapka z daszkiem.jpg",
+          "odp": "Czapka z daszkiem"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Czapka zimowa.jpg",
+          "odp": "Czapka zimowa"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Dres.jpg",
+          "odp": "Dres"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Dżinsy.jpg",
+          "odp": "Dżinsy"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kalosze.jpg",
+          "odp": "Kalosze"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kamizelka.jpg",
+          "odp": "Kamizelka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kapcie.jpg",
+          "odp": "Kapcie"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kapelusz.jpg",
+          "odp": "Kapelusz"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kardigan.jpg",
+          "odp": "Kardigan"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kaszkiet.jpg",
+          "odp": "Kaszkiet"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kimono.jpg",
+          "odp": "Kimono"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Klapki.jpg",
+          "odp": "Klapki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kolczyki.jpg",
+          "odp": "Kolczyki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Koszula.jpg",
+          "odp": "Koszula"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Koszulka polo.jpg",
+          "odp": "Koszulka polo"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Koszulka.jpg",
+          "odp": "Koszulka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Krawat.jpg",
+          "odp": "Krawat"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Kurtka.jpg",
+          "odp": "Kurtka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Legginsy.jpg",
+          "odp": "Legginsy"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Majtki.jpg",
+          "odp": "Majtki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Marynarka.jpg",
+          "odp": "Marynarka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Mokasyny.jpg",
+          "odp": "Mokasyny"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Muszka.jpg",
+          "odp": "Muszka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Naszyjnik.jpg",
+          "odp": "Naszyjnik"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Ogrodniczki.jpg",
+          "odp": "Ogrodniczki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Okulary przeciwsłoneczne.jpg",
+          "odp": "Okulary przeciwsłoneczne"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Okulary.jpg",
+          "odp": "Okulary"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Pasek.jpg",
+          "odp": "Pasek"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Pierścionek.jpg",
+          "odp": "Pierścionek"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Piżama.jpg",
+          "odp": "Piżama"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Poncho.jpg",
+          "odp": "Poncho"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Płaszcz przeciwdeszczowy.jpg",
+          "odp": "Płaszcz przeciwdeszczowy"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Płaszcz.jpg",
+          "odp": "Płaszcz"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Rajstopy.jpg",
+          "odp": "Rajstopy"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Rękawiczki.jpg",
+          "odp": "Rękawiczki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Skarpetki.jpg",
+          "odp": "Skarpetki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Spinki do włosów.jpg",
+          "odp": "Spinki do włosów"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Spódnica.jpg",
+          "odp": "Spódnica"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Strój kąpielowy(Body).jpg",
+          "odp": "Strój kąpielowy(Body)"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Sukienka.jpg",
+          "odp": "Sukienka"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Suknia ślubna.jpg",
+          "odp": "Suknia ślubna"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Sweter.jpg",
+          "odp": "Sweter"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Sygnet.jpg",
+          "odp": "Sygnet"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Szalik.jpg",
+          "odp": "Szalik"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Szelki.jpg",
+          "odp": "Szelki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Szlafrok.jpg",
+          "odp": "Szlafrok"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Szorty.jpg",
+          "odp": "Szorty"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Szpilki.jpg",
+          "odp": "Szpilki"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Top.jpg",
+          "odp": "Top"
+        },
+        {
+          "plik": "zdjecia/24_Ubrania_i_dodatki/Zegarek.jpg",
+          "odp": "Zegarek"
+        }
+      ]
+    },
+    {
+      "nazwa": "Bajki",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/25_Bajki/101 Dalmatyńczyków.jpg",
+          "odp": "101 Dalmatyńczyków"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Aladyn.jpg",
+          "odp": "Aladyn"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Alicja w Krainie Czarów.jpg",
+          "odp": "Alicja w Krainie Czarów"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Auta.jpg",
+          "odp": "Auta"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Bambi.jpg",
+          "odp": "Bambi"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Bolek i Lolek.jpg",
+          "odp": "Bolek i Lolek"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Coco.jpg",
+          "odp": "Coco"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Czerwony Kapturek.jpg",
+          "odp": "Czerwony Kapturek"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Dawno temu w trawie.jpg",
+          "odp": "Dawno temu w trawie"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Epoka Lodowcowa.jpg",
+          "odp": "Epoka Lodowcowa"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Gdzie jest Nemo.jpg",
+          "odp": "Gdzie jest Nemo"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Herkules.jpg",
+          "odp": "Herkules"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Hotel Transylwania.jpg",
+          "odp": "Hotel Transylwania"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Iniemamocni.jpg",
+          "odp": "Iniemamocni"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Jak ukraść Księżyc(Minionki).jpg",
+          "odp": "Jak ukraść Księżyc(Minionki)"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Jak wytresować smoka.jpg",
+          "odp": "Jak wytresować smoka"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Jaś i Małgosia.jpg",
+          "odp": "Jaś i Małgosia"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kacze Opowieści.jpg",
+          "odp": "Kacze Opowieści"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kaczor Donald.jpg",
+          "odp": "Kaczor Donald"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kopciuszek.jpg",
+          "odp": "Kopciuszek"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kot w butach.jpg",
+          "odp": "Kot w butach"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kraina Lodu.jpg",
+          "odp": "Kraina Lodu"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Krecik.jpg",
+          "odp": "Krecik"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Król Lew.jpg",
+          "odp": "Król Lew"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kubuś Puchatek.jpg",
+          "odp": "Kubuś Puchatek"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Kung Fu Panda.jpg",
+          "odp": "Kung Fu Panda"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Lilo i Stich.jpg",
+          "odp": "Lilo i Stich"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Madagaskar.jpg",
+          "odp": "Madagaskar"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Mała syrenka (Ariel).jpg",
+          "odp": "Mała syrenka (Ariel)"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Merida Waleczna.jpg",
+          "odp": "Merida Waleczna"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Mulan.jpg",
+          "odp": "Mulan"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Muminki.jpg",
+          "odp": "Muminki"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Myszka Miki.jpg",
+          "odp": "Myszka Miki"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Odlot.jpg",
+          "odp": "Odlot"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Pinokio.jpg",
+          "odp": "Pinokio"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Piotruś Pan.jpg",
+          "odp": "Piotruś Pan"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Piękna i Bestia.jpg",
+          "odp": "Piękna i Bestia"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Pocahontas.jpg",
+          "odp": "Pocahontas"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Pokémon.jpg",
+          "odp": "Pokémon"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Potwory i spółka.jpg",
+          "odp": "Potwory i spółka"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Psi Patrol.jpg",
+          "odp": "Psi Patrol"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Ralph Demolka.jpg",
+          "odp": "Ralph Demolka"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Ratatuj.jpg",
+          "odp": "Ratatuj"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Reksio.jpg",
+          "odp": "Reksio"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Roszpunka.jpg",
+          "odp": "Roszpunka"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Scooby-Doo.jpg",
+          "odp": "Scooby Doo"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Shrek.jpg",
+          "odp": "Shrek"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Smerfy.jpg",
+          "odp": "Smerfy"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/SpongeBob Kanciastoporty.jpg",
+          "odp": "SpongeBob Kanciastoporty"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Tarzan.jpg",
+          "odp": "Tarzan"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Tom i Jerry.jpg",
+          "odp": "Tom i Jerry"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Toy Story.jpg",
+          "odp": "Toy Story"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Trzy świnki.jpg",
+          "odp": "Trzy świnki"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Vaiana.jpg",
+          "odp": "Vaiana"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/W głowie się nie mieści.jpg",
+          "odp": "W głowie się nie mieści"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/WALL-E.jpg",
+          "odp": "WALL E"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Zakochany kundel.jpg",
+          "odp": "Zakochany kundel"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Zwierzogród.jpg",
+          "odp": "Zwierzogród"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Śnieżka.jpg",
+          "odp": "Śnieżka"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Śpiąca królewna.jpg",
+          "odp": "Śpiąca królewna"
+        },
+        {
+          "plik": "zdjecia/25_Bajki/Świnka Peppa.jpg",
+          "odp": "Świnka Peppa"
+        }
+      ]
+    }
+  ]
+}
