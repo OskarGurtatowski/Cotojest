@@ -1424,6 +1424,219 @@
       ]
     },
     {
+      "nazwa": "Ciało człowieka przyciete",
+      "zdjecia": [
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Bark.jpg",
+          "odp": "Bark"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Biceps.jpg",
+          "odp": "Biceps"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Brew.jpg",
+          "odp": "Brew"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Brzuch.jpg",
+          "odp": "Brzuch"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Czaszka.jpg",
+          "odp": "Czaszka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/DNA.jpg",
+          "odp": "DNA"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Dłoń.jpg",
+          "odp": "Dłoń"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Elektrokardiografia (EKG).jpg",
+          "odp": "Elektrokardiografia (EKG)"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Jelita.jpg",
+          "odp": "Jelita"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Język.jpg",
+          "odp": "Język"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Kciuk.jpg",
+          "odp": "Kciuk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Kolano.jpg",
+          "odp": "Kolano"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Kostka.jpg",
+          "odp": "Kostka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Kość.jpg",
+          "odp": "Kość"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Kregoslup.jpg",
+          "odp": "Kregoslup"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Krwinki.jpg",
+          "odp": "Krwinki"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Miednica.jpg",
+          "odp": "Miednica"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Mózg.jpg",
+          "odp": "Mózg"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Naczynia krwionosne.jpg",
+          "odp": "Naczynia krwionosne"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Nadgarstek.jpg",
+          "odp": "Nadgarstek"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Neuron.jpg",
+          "odp": "Neuron"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Nos.jpg",
+          "odp": "Nos"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Obojczyk.jpg",
+          "odp": "Obojczyk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Odcisk palca.jpg",
+          "odp": "Odcisk palca"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Oko.jpg",
+          "odp": "Oko"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Paznokieć.jpg",
+          "odp": "Paznokieć"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Pieprzyk.jpg",
+          "odp": "Pieprzyk"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Piercing.jpg",
+          "odp": "Piercing"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Pięść.jpg",
+          "odp": "Pięść"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Plecy.jpg",
+          "odp": "Plecy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Pryszcze.jpg",
+          "odp": "Pryszcze"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Pępek.jpg",
+          "odp": "Pępek"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Płuca.jpg",
+          "odp": "Płuca"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Rezonans magnetyczny(RM, MRI).jpg",
+          "odp": "Rezonans magnetyczny(RM, MRI)"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Rzęsy.jpg",
+          "odp": "Rzęsy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Serce.jpg",
+          "odp": "Serce"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Skóra.jpg",
+          "odp": "Skóra"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Stopa.jpg",
+          "odp": "Stopa"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Szkielet.jpg",
+          "odp": "Szkielet"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Szyja.jpg",
+          "odp": "Szyja"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Tatuaże.jpg",
+          "odp": "Tatuaże"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Trzustka.jpg",
+          "odp": "Trzustka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Ucho.jpg",
+          "odp": "Ucho"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Udo.jpg",
+          "odp": "Udo"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Usta.jpg",
+          "odp": "Usta"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Wątroba.jpg",
+          "odp": "Wątroba"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Włosy.jpg",
+          "odp": "Włosy"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Zdjęcie rentgenowskie.jpg",
+          "odp": "Zdjęcie rentgenowskie"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Zęby.jpg",
+          "odp": "Zęby"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Łokieć.jpg",
+          "odp": "Łokieć"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Łydka.jpg",
+          "odp": "Łydka"
+        },
+        {
+          "plik": "zdjecia/07_Ciało_człowieka_przyciete/Żołądek.jpg",
+          "odp": "Żołądek"
+        }
+      ]
+    },
+    {
       "nazwa": "W Kuchni",
       "zdjecia": [
         {
@@ -1893,16 +2106,20 @@
           "odp": "2,5"
         },
         {
+          "plik": "zdjecia/10_Matematyka/Czterdzieści dwa.jpg",
+          "odp": "Czterdzieści dwa"
+        },
+        {
           "plik": "zdjecia/10_Matematyka/Czterdzieści pięć.jpg",
           "odp": "Czterdzieści pięć"
         },
         {
-          "plik": "zdjecia/10_Matematyka/Pięćdziesiąt jeden stopni.jpg",
-          "odp": "Pięćdziesiąt jeden stopni"
-        },
-        {
           "plik": "zdjecia/10_Matematyka/Dwadzieścia cztery(2).jpg",
           "odp": "Dwadzieścia cztery(2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dwadzieścia cztery(3).jpg",
+          "odp": "Dwadzieścia cztery(3)"
         },
         {
           "plik": "zdjecia/10_Matematyka/Dwadzieścia cztery.jpg",
@@ -1925,20 +2142,36 @@
           "odp": "Dwieście"
         },
         {
-          "plik": "zdjecia/10_Matematyka/Dziewięć (2).jpg",
-          "odp": "Dziewięć (2)"
-        },
-        {
           "plik": "zdjecia/10_Matematyka/Dziewięć.jpg",
           "odp": "Dziewięć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Dziewięćdziesiąt dziewięć.jpg",
+          "odp": "Dziewięćdziesiąt dziewięć"
         },
         {
           "plik": "zdjecia/10_Matematyka/Dziewięćdziesiąt.jpg",
           "odp": "Dziewięćdziesiąt"
         },
         {
+          "plik": "zdjecia/10_Matematyka/Jeden(2).jpg",
+          "odp": "Jeden(2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Jeden(3).jpg",
+          "odp": "Jeden(3)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Jeden(4).jpg",
+          "odp": "Jeden(4)"
+        },
+        {
           "plik": "zdjecia/10_Matematyka/Jeden.jpg",
           "odp": "Jeden"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Minus jeden.jpg",
+          "odp": "Minus jeden"
         },
         {
           "plik": "zdjecia/10_Matematyka/Osiem.jpg",
@@ -1947,6 +2180,26 @@
         {
           "plik": "zdjecia/10_Matematyka/Piętnaście.jpg",
           "odp": "Piętnaście"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Pięćdziesiąt jeden.jpg",
+          "odp": "Pięćdziesiąt jeden"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Pięćdziesiąt osiem.jpg",
+          "odp": "Pięćdziesiąt osiem"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sto czterdzieści.jpg",
+          "odp": "Sto czterdzieści"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sto dwadzieścia jeden.jpg",
+          "odp": "Sto dwadzieścia jeden"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Sto dziesięć.jpg",
+          "odp": "Sto dziesięć"
         },
         {
           "plik": "zdjecia/10_Matematyka/Szesnaście.jpg",
@@ -1969,6 +2222,10 @@
           "odp": "Trzy czwarte"
         },
         {
+          "plik": "zdjecia/10_Matematyka/Trzydzieści dziewięć (2).jpg",
+          "odp": "Trzydzieści dziewięć (2)"
+        },
+        {
           "plik": "zdjecia/10_Matematyka/Trzydzieści dziewięć.jpg",
           "odp": "Trzydzieści dziewięć"
         },
@@ -1977,8 +2234,20 @@
           "odp": "Trzydzieści pięć"
         },
         {
+          "plik": "zdjecia/10_Matematyka/Trzydzieści sześć (2).jpg",
+          "odp": "Trzydzieści sześć (2)"
+        },
+        {
           "plik": "zdjecia/10_Matematyka/Trzydzieści sześć.jpg",
           "odp": "Trzydzieści sześć"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Zero(2).jpg",
+          "odp": "Zero(2)"
+        },
+        {
+          "plik": "zdjecia/10_Matematyka/Zero(3).jpg",
+          "odp": "Zero(3)"
         },
         {
           "plik": "zdjecia/10_Matematyka/Zero.jpg",
